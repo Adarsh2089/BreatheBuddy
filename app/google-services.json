@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "259530519063",
+    "project_id": "breathebuddy-bf174",
+    "storage_bucket": "breathebuddy-bf174.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:259530519063:android:9261a20b0e8bdf6c636252",
+        "android_client_info": {
+          "package_name": "com.adarsh.breathebuddy"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD6M6pyYV8AHAEHQKNmGfFjiK8lqPCTzUc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
